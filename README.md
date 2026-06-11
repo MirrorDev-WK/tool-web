@@ -1,0 +1,1 @@
+Build a new standalone Next.js project — a developer tools hub focused on JVM/Android/Kotlin developers. The anchor tool is JSON → Kotlin data class generator. Monetization via AdSense + sponsor slot. All tools are client-side only (no backend needed).
